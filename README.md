@@ -23,10 +23,10 @@ and start it with demo data:
 
 ```bash
 cd ../jtrax-backend
-PORT=8790 JTRAX_DB=/tmp/jtrax-dev.db go run ./cmd/server
+PORT=8790 JTRAX_DB=/tmp/jtrax-dev.db JTRAX_SEED=1 go run ./cmd/server
 ```
 
-On first startup the backend fills an empty local database with a demo academy: a parent, two
+With `JTRAX_SEED=1`, the backend fills an empty local database with a demo academy on first startup: a parent, two
 children, classes, puzzles. Every seeded account shares one development
 password, `DevPassword` in `jtrax-backend/internal/db/seed.go`.
 
